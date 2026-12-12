@@ -35,25 +35,34 @@ footer { margin-top: 4rem; color: #86868b; font-size: .85rem; }
 </head>
 <body>
 <h1>Odd Lotz — Privacy</h1>
-<p class="sub">Last updated 11 December 2026.</p>
+<p class="sub">Last updated 12 December 2026.</p>
 <h2>The short version</h2>
-<p>Your collection lives on your phone. One thing leaves it: which Fugglers you have marked as owned, so the app can show how many other people own the same ones.</p>
+<p>Your collection lives on your phone. Two things leave it: which Fugglers you have marked as owned, so the app can show how many other people own the same ones, and the ad requests the banner on the collection screen makes to Google.</p>
 <h2>What is stored on our server</h2>
 <p>For each install, a list of rows of the form <strong>(anonymous id, Fuggler id, BUTT-on type)</strong>.</p>
-<p>That is everything. There is no name, no email address, no account, no device identifier, no location, no advertising id, no analytics and no crash reporting.</p>
+<p>That is everything we store. There is no name, no email address, no account, no location, no analytics and no crash reporting.</p>
 <p>As with any request to any server, our hosting provider sees the IP address the request came from and the app and iOS version that made it. We do not read it, store it against your rows, or use it for anything; it exists in their logs to stop abuse.</p>
+<h2>Advertising</h2>
+<p>The collection screen shows one banner ad, supplied by <strong>Google AdMob</strong>. Ads are how the app stays free.</p>
+<p>To fill that banner, Google receives a request from your device. Google — not us — collects device and advertising identifiers, approximate location derived from your IP address, and what you do with the ad. We never see any of it. We cannot tell which ads you were shown, and we cannot connect anything about advertising to your collection or to your anonymous id.</p>
+<p>What that request contains depends on an answer you give:</p>
+<p>- <strong>If you allow tracking</strong> when iOS asks, Google may use your device&#x27;s advertising identifier to pick ads based on your interests, including things you have done in other apps. - <strong>If you decline</strong>, the advertising identifier is not available and the ads you see are generic. The app works exactly the same either way, and you can change your answer at any time in <strong>Settings → Privacy &amp; Security → Tracking</strong>.</p>
+<p>Where the law requires it, you will be asked separately whether Google may use your data for personalised ads, before any ad loads. You can reopen that choice from the same prompt.</p>
+<p>How Google handles this data is covered by its own policies, not ours: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></p>
 <h2>The anonymous id</h2>
-<p>The first time the app runs it creates a random identifier with no connection to you, your phone or any account. It exists so that your shelf counts once rather than once per launch, and so that un-marking a Fuggler can remove the right row.</p>
+<p>The first time the app runs it creates a random identifier with no connection to you, your phone or any account. It exists so that your shelf counts once rather than once per launch, and so that un-marking a Fuggler can remove the right row. It is not shared with Google and has nothing to do with advertising.</p>
 <p>We cannot work out who you are from it, and we do not try.</p>
 <h2>What stays on your phone only</h2>
-<p>Your wishlist, your favourites, quantities, unlock dates, your collector name, your photos, your notes and anything you have switched off from counting. None of it is uploaded.</p>
+<p>Your wishlist, your favourites, quantities, unlock dates, your collector name, your photos, your notes and anything you have switched off from counting. None of it is uploaded, and none of it is used to choose ads.</p>
 <h2>What other people can see</h2>
 <p>Totals only — how many collectors own a given Fuggler in a given BUTT-on. Nobody, including us, can read an individual collection through the app. The database refuses it: each anonymous id can read and write only its own rows.</p>
 <h2>Deleting your data</h2>
 <p>Deleting the app removes the local collection. To remove the uploaded rows as well, contact us at the address below and we will delete the anonymous id and everything attached to it.</p>
 <p class="note">An in-app control for this is not built yet.</p>
+<p>To reset what Google holds for advertising, turn off tracking for Odd Lotz in <strong>Settings → Privacy &amp; Security → Tracking</strong>, or reset your advertising identifier in <strong>Settings → Privacy &amp; Security → Apple Advertising</strong>.</p>
 <h2>Children</h2>
 <p>Odd Lotz does not knowingly collect personal information from anyone, of any age, beyond the anonymous id described above.</p>
+<p>The app is not aimed at children and is not in the App Store&#x27;s Kids category. It carries advertising, and iOS does not show the tracking request to users under 18, so for those users ads are generic and no advertising identifier is used.</p>
 <h2>Changes</h2>
 <p>If what we collect ever changes, this page changes with it, and the version shipped in the app will say so.</p>
 <h2>Contact</h2>

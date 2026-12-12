@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Odd Lotz — Privacy</title>
+<meta name="description" content="What Odd Lotz stores, and what never leaves your phone.">
+<style>
+:root { color-scheme: light dark; }
+* { box-sizing: border-box; }
+body {
+  margin: 0 auto; padding: 3rem 1.5rem 6rem; max-width: 34rem;
+  font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: #1d1d1f; background: #fff;
+  -webkit-text-size-adjust: 100%;
+}
+h1 { font-size: 1.9rem; line-height: 1.2; letter-spacing: -0.02em; margin: 0 0 .4rem; }
+h2 {
+  font-size: 1.05rem; letter-spacing: .01em; text-transform: uppercase;
+  color: #6e6e73; margin: 2.75rem 0 .6rem; font-weight: 600;
+}
+p { margin: 0 0 1rem; }
+.sub { color: #6e6e73; font-size: .95rem; margin-bottom: 2rem; }
+.note { color: #6e6e73; font-size: .95rem; }
+strong { font-weight: 600; }
+a { color: #0066cc; }
+footer { margin-top: 4rem; color: #86868b; font-size: .85rem; }
+@media (prefers-color-scheme: dark) {
+  body { color: #f5f5f7; background: #000; }
+  h2, .sub, .note { color: #98989d; }
+  a { color: #2997ff; }
+  footer { color: #6e6e73; }
+}
+</style>
+</head>
+<body>
+<h1>Odd Lotz — Privacy</h1>
+<p class="sub">Last updated 11 December 2026.</p>
+<h2>The short version</h2>
+<p>Your collection lives on your phone. One thing leaves it: which Fugglers you have marked as owned, so the app can show how many other people own the same ones.</p>
+<h2>What is stored on our server</h2>
+<p>For each install, a list of rows of the form <strong>(anonymous id, Fuggler id, BUTT-on type)</strong>.</p>
+<p>That is everything. There is no name, no email address, no account, no device identifier, no location, no advertising id, no analytics and no crash reporting.</p>
+<p>As with any request to any server, our hosting provider sees the IP address the request came from and the app and iOS version that made it. We do not read it, store it against your rows, or use it for anything; it exists in their logs to stop abuse.</p>
+<h2>The anonymous id</h2>
+<p>The first time the app runs it creates a random identifier with no connection to you, your phone or any account. It exists so that your shelf counts once rather than once per launch, and so that un-marking a Fuggler can remove the right row.</p>
+<p>We cannot work out who you are from it, and we do not try.</p>
+<h2>What stays on your phone only</h2>
+<p>Your wishlist, your favourites, quantities, unlock dates, your collector name, your photos, your notes and anything you have switched off from counting. None of it is uploaded.</p>
+<h2>What other people can see</h2>
+<p>Totals only — how many collectors own a given Fuggler in a given BUTT-on. Nobody, including us, can read an individual collection through the app. The database refuses it: each anonymous id can read and write only its own rows.</p>
+<h2>Deleting your data</h2>
+<p>Deleting the app removes the local collection. To remove the uploaded rows as well, contact us at the address below and we will delete the anonymous id and everything attached to it.</p>
+<p class="note">An in-app control for this is not built yet.</p>
+<h2>Children</h2>
+<p>Odd Lotz does not knowingly collect personal information from anyone, of any age, beyond the anonymous id described above.</p>
+<h2>Changes</h2>
+<p>If what we collect ever changes, this page changes with it, and the version shipped in the app will say so.</p>
+<h2>Contact</h2>
+<p>Questions, or a request to delete your rows: <strong><a href="mailto:privacy@oddlotz.app">privacy@oddlotz.app</a></strong></p>
+<footer>Odd Lotz is an independent app and is not affiliated with, endorsed by, or sponsored by any toy manufacturer or brand.</footer>
+</body>
+</html>

@@ -1,72 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Odd Lotz — Privacy</title>
-<meta name="description" content="What Odd Lotz stores, and what never leaves your phone.">
-<style>
-:root { color-scheme: light dark; }
-* { box-sizing: border-box; }
-body {
-  margin: 0 auto; padding: 3rem 1.5rem 6rem; max-width: 34rem;
-  font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  color: #1d1d1f; background: #fff;
-  -webkit-text-size-adjust: 100%;
-}
-h1 { font-size: 1.9rem; line-height: 1.2; letter-spacing: -0.02em; margin: 0 0 .4rem; }
-h2 {
-  font-size: 1.05rem; letter-spacing: .01em; text-transform: uppercase;
-  color: #6e6e73; margin: 2.75rem 0 .6rem; font-weight: 600;
-}
-p { margin: 0 0 1rem; }
-.sub { color: #6e6e73; font-size: .95rem; margin-bottom: 2rem; }
-.note { color: #6e6e73; font-size: .95rem; }
-strong { font-weight: 600; }
-a { color: #0066cc; }
-footer { margin-top: 4rem; color: #86868b; font-size: .85rem; }
-@media (prefers-color-scheme: dark) {
-  body { color: #f5f5f7; background: #000; }
-  h2, .sub, .note { color: #98989d; }
-  a { color: #2997ff; }
-  footer { color: #6e6e73; }
-}
-</style>
-</head>
-<body>
-<h1>Odd Lotz — Privacy</h1>
-<p class="sub">Last updated 12 December 2026.</p>
-<h2>The short version</h2>
-<p>Your collection lives on your phone. Two things leave it: which Fugglers you have marked as owned, so the app can show how many other people own the same ones, and the ad requests the banner on the collection screen makes to Google.</p>
-<h2>What is stored on our server</h2>
-<p>For each install, a list of rows of the form <strong>(anonymous id, Fuggler id, BUTT-on type)</strong>.</p>
-<p>That is everything we store. There is no name, no email address, no account, no location, no analytics and no crash reporting.</p>
-<p>As with any request to any server, our hosting provider sees the IP address the request came from and the app and iOS version that made it. We do not read it, store it against your rows, or use it for anything; it exists in their logs to stop abuse.</p>
-<h2>Advertising</h2>
-<p>The collection screen shows one banner ad, supplied by <strong>Google AdMob</strong>. Ads are how the app stays free.</p>
-<p>To fill that banner, Google receives a request from your device. Google — not us — collects device and advertising identifiers, approximate location derived from your IP address, and what you do with the ad. We never see any of it. We cannot tell which ads you were shown, and we cannot connect anything about advertising to your collection or to your anonymous id.</p>
-<p>What that request contains depends on an answer you give:</p>
-<p>- <strong>If you allow tracking</strong> when iOS asks, Google may use your device&#x27;s advertising identifier to pick ads based on your interests, including things you have done in other apps. - <strong>If you decline</strong>, the advertising identifier is not available and the ads you see are generic. The app works exactly the same either way, and you can change your answer at any time in <strong>Settings → Privacy &amp; Security → Tracking</strong>.</p>
-<p>Where the law requires it, you will be asked separately whether Google may use your data for personalised ads, before any ad loads. You can reopen that choice from the same prompt.</p>
-<p>How Google handles this data is covered by its own policies, not ours: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></p>
-<h2>The anonymous id</h2>
-<p>The first time the app runs it creates a random identifier with no connection to you, your phone or any account. It exists so that your shelf counts once rather than once per launch, and so that un-marking a Fuggler can remove the right row. It is not shared with Google and has nothing to do with advertising.</p>
-<p>We cannot work out who you are from it, and we do not try.</p>
-<h2>What stays on your phone only</h2>
-<p>Your wishlist, your favourites, quantities, unlock dates, your collector name, your photos, your notes and anything you have switched off from counting. None of it is uploaded, and none of it is used to choose ads.</p>
-<h2>What other people can see</h2>
-<p>Totals only — how many collectors own a given Fuggler in a given BUTT-on. Nobody, including us, can read an individual collection through the app. The database refuses it: each anonymous id can read and write only its own rows.</p>
-<h2>Deleting your data</h2>
-<p>Deleting the app removes the local collection. To remove the uploaded rows as well, contact us at the address below and we will delete the anonymous id and everything attached to it.</p>
-<p class="note">An in-app control for this is not built yet.</p>
-<p>To reset what Google holds for advertising, turn off tracking for Odd Lotz in <strong>Settings → Privacy &amp; Security → Tracking</strong>, or reset your advertising identifier in <strong>Settings → Privacy &amp; Security → Apple Advertising</strong>.</p>
-<h2>Children</h2>
-<p>Odd Lotz does not knowingly collect personal information from anyone, of any age, beyond the anonymous id described above.</p>
-<p>The app is not aimed at children and is not in the App Store&#x27;s Kids category. It carries advertising, and iOS does not show the tracking request to users under 18, so for those users ads are generic and no advertising identifier is used.</p>
-<h2>Changes</h2>
-<p>If what we collect ever changes, this page changes with it, and the version shipped in the app will say so.</p>
-<h2>Contact</h2>
-<p>Questions, or a request to delete your rows: <strong><a href="mailto:privacy@oddlotz.app">privacy@oddlotz.app</a></strong></p>
-<footer>Odd Lotz is an independent app and is not affiliated with, endorsed by, or sponsored by any toy manufacturer or brand.</footer>
-</body>
-</html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Odd Lotz — Privacy</title><style>body{max-width:42rem;margin:3rem auto;padding:0 1.5rem;font:17px/1.65 system-ui,sans-serif}h2{margin-top:2rem}</style></head><body>
+<h1>Odd Lotz — Privacy</h1><p>Last updated 22 December 2026.</p>
+<h2>The short version</h2><p>You need an account to use Odd Lotz. We keep what you put in it so that you can sign in and your friends can see your collection. The app shows ads from Google. We do not sell your information, and we add no analytics of our own.</p>
+<h2>What we store</h2><p><strong>Your account.</strong> Your email address and password. The password is stored scrambled by our hosting provider, and we cannot read it.</p><p><strong>Your profile.</strong> Your username, and the name, bio, profile picture and photos you choose to add.</p><p><strong>Your collection.</strong> Which Fugglers you own, your favorites, and the totals and highlights shown on your profile.</p><p><strong>Other people.</strong> Your friends, friend requests, the people you block, and the collections you share.</p><p><strong>Settings and safety.</strong> Your notification and privacy settings, which version of our terms you agreed to and when, and any reports you send or that are made about you.</p><p>Like any online service, our hosting provider also sees the internet address and app version of each request.</p>
+<h2>Where it is stored</h2><p>On your phone, and with <strong>Supabase</strong>, the company that hosts our accounts, database and photos. Information is encrypted while it travels between the app and Supabase.</p><p>Profile photos have a public web address with a random name. The app only shows them to people allowed to see your profile, but anyone who is given the exact address can open the photo. A photo you replace or remove stops showing on your profile, and its file is deleted when you delete your account.</p>
+<h2>Who can see it</h2><p>Friends you accept can see your profile, photos and collection highlights. People you share a collection with can see your name and what is in that collection. Someone who types your exact username can see your name, unless you turn on Private Profile.</p><p>Everyone can see what share of collectors own each Fuggler. That never includes names.</p><p>We look at accounts and content when we need to answer you, deal with a report, or keep the service working.</p>
+<h2>Advertising</h2><p>The app shows banner ads from <strong>Google AdMob</strong>. To do that, Google collects your internet address, which gives a rough location, how you use the ads, crash and performance details, and identifiers for your device, including its advertising identifier. Google uses this for advertising, analytics and preventing fraud, and explains it <a href="https://policies.google.com/technologies/partner-sites">here</a>.</p><p>On an iPhone, Google can only use the advertising identifier if you allow tracking when asked. You can change that in <strong>Settings → Privacy &amp; Security → Tracking</strong>. On Android, you can reset or delete the advertising ID in <strong>Settings → Privacy → Ads</strong>.</p><p>Where the law requires it, you are asked separately about personalised ads.</p>
+<h2>What stays on your phone</h2><p>How many copies you have, unlock dates, your wishlist and your backup files are saved on your phone. Only totals and your most recent unlocks appear on your profile.</p>
+<h2>Deleting your account</h2><p>In the app, open <strong>Settings → Account Details → Delete Account</strong>. You can also ask by email. The steps, what is deleted and what is kept are at <a href="https://oddlotz.app/delete-account/">oddlotz.app/delete-account/</a>.</p>
+<h2>Children</h2><p>Odd Lotz is not aimed at children, and you need to be at least 13 to have an account. If you think a younger child has one, email us and we will delete it.</p>
+<h2>Changes</h2><p>If what we collect changes, this page changes with it.</p><h2>Contact</h2><p>Questions, or a request about your information: <a href="mailto:privacy@oddlotz.app">privacy@oddlotz.app</a></p><footer>Odd Lotz is an independent app and is not affiliated with, endorsed by, or sponsored by any toy manufacturer or brand.</footer></body></html>
